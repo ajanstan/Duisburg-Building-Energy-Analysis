@@ -56,4 +56,4 @@ My simplified daily calculation for the same house gives a higher baseline of ab
 
 Contains information from [ETHOS.BUILDA v8_20240916](https://ethos-builda.fz-juelich.de/api/v8_20240916/swagger/) under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Other sources include IEE Projects TABULA + EPISCOPE (www.episcope.eu), IWU, DWD, Hotmaps and © OpenStreetMap contributors. See [sources, licences and changes](SOURCES.md) for attribution and reuse terms.
 
-AI tools helped with coding, troubleshooting and documentation. The project is a preliminary study. An energy certificate requires a separate assessment.
+AI tools helped with coding, troubleshooting and documentation. The project is a preliminary study. 
