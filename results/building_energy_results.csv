@@ -1,0 +1,4 @@
+building_id,area_m2,heating_kwh_per_m2,scenario,yearly_heating_kwh,savings_kwh,savings_percent,gas_kwh,electricity_kwh,energy_cost_eur,cost_savings_eur,investment_eur,payback_years
+DE.N.SFH.05.Gen.ReEx.001.001,110.2,179.70974565008797,Current,19804.0,0.0,0.0,29263.006875598832,467.0171366991492,3651.67,0.0,0,
+DE.N.SFH.05.Gen.ReEx.001.002,110.2,129.1719203204529,Renovation 1,14235.0,5569.0,28.1,18527.411453512334,695.8007760682169,2432.03,1219.64,40000,32.8
+DE.N.SFH.05.Gen.ReEx.001.003,110.2,56.5117256737649,Renovation 2,6228.0,13576.0,68.6,7513.631665526067,1248.591014963924,1276.21,2375.46,80000,33.7
